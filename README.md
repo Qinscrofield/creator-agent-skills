@@ -13,6 +13,7 @@
 | [de-ai-writing](skills/de-ai-writing/SKILL.md) | 把 AI 味重的改稿改回自然的人话 | 我的改稿习惯：立场与内容不动，只拆公式化节奏 |
 | [finance-explainer](skills/finance-explainer/SKILL.md) | 把财经、地缘、汽车热点做成 75 秒竖屏解读短片 | 借鉴 wallstreet-explainer 的镜头表思路（MIT），按我的平台与语气重写：事实关、一表两出、证据上墙、出处随片发布 |
 | [style-sketch](skills/style-sketch/SKILL.md) | 把参考图变成风格化画面和「逐笔显现」的作画过程 GIF，全本地 CPU 运行 | 借鉴 claude-drawing-skill 的「代码作画」思路（MIT），实现原创：线稿、水墨、剪纸、木刻、白板五种风格，numpy + Pillow 本地出图 |
+| [talking-head-fx](skills/talking-head-fx/SKILL.md) | 给真人口播做克制型头像动效：证据全屏时人缩到角落画中画，另有背景虚化、描边、字幕条 | 借鉴 claude-video-effects 的人脸定位思路（PolyForm Shield，仅借鉴想法），实现原创：OpenCV 人脸追踪 + 四种叙事型效果，不含对方代码与素材 |
 
 ## 我的内容线
 
