@@ -12,6 +12,7 @@
 | [topic-evaluation](skills/topic-evaluation/SKILL.md) | 判断一个选题值不值得做、从哪个角度做 | 我的选题流程：灵感 → 脚本 → 拍摄 → 剪辑 → 待发布 → 已发布 |
 | [de-ai-writing](skills/de-ai-writing/SKILL.md) | 把 AI 味重的改稿改回自然的人话 | 我的改稿习惯：立场与内容不动，只拆公式化节奏 |
 | [finance-explainer](skills/finance-explainer/SKILL.md) | 把财经、地缘、汽车热点做成 75 秒竖屏解读短片 | 借鉴 wallstreet-explainer 的镜头表思路（MIT），按我的平台与语气重写：事实关、一表两出、证据上墙、出处随片发布 |
+| [style-sketch](skills/style-sketch/SKILL.md) | 把参考图变成风格化画面和「逐笔显现」的作画过程 GIF，全本地 CPU 运行 | 借鉴 claude-drawing-skill 的「代码作画」思路（MIT），实现原创：线稿、水墨、剪纸、木刻、白板五种风格，numpy + Pillow 本地出图 |
 
 ## 我的内容线
 
